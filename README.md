@@ -31,7 +31,7 @@
 
 ## The Thesis
 
-> **The bottleneck in AI is no longer intelligence — it is delegation.**  
+> **The bottleneck in AI is no longer intelligence — it is delegation.**<br>
 > Clear boundaries of authority, explicit approval rules, and verifiable execution are what turn a demo into a system people trust with real work, real devices, and real money.
 
 My path has always been about building systems where quality holds regardless of who runs them — from operations at **McDonald's** and **P&G**, to cross-border M&A due diligence, internal controls, government grant audits (zero findings), and **Washington State CPA** practice. Today I translate regulations, domain expertise, and operational judgment into **specification-first, software-verifiable agent systems** — and grow the open ecosystem around them.
