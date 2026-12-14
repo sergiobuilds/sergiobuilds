@@ -1,13 +1,19 @@
+<p align="center">
+  <img src="https://raw.githubusercontent.com/sergiobuilds/sergiobuilds/main/assets/delegation-banner.webp" width="100%" alt="Intent -> Specification -> Bounded Delegation -> Verification">
+</p>
+
 <div align="center">
 
 # Jeongseung Lee (Sergio)
 
-### Entrepreneur · Ouroboros Maintainer · Building verifiable agent systems
+### Designing how humans delegate to AI — safely, verifiably, at scale.
+
+**Entrepreneur · Ouroboros Maintainer · CPA**
 
 <p>
-  <img src="https://img.shields.io/badge/BUILD-verifiable_agent_systems-29B5E8?style=for-the-badge&labelColor=111111" alt="Build verifiable agent systems">
-  <img src="https://img.shields.io/badge/MAINTAIN-Ouroboros_Agent_OS-73D4B4?style=for-the-badge&labelColor=111111" alt="Maintain Ouroboros Agent OS">
-  <img src="https://img.shields.io/badge/GROW-OURO_LABS_ecosystem-F2C14E?style=for-the-badge&labelColor=111111" alt="Grow OURO LABS ecosystem">
+  <img src="https://img.shields.io/badge/DELEGATE-bounded_autonomy-29B5E8?style=for-the-badge&labelColor=111111" alt="Bounded autonomy">
+  <img src="https://img.shields.io/badge/MAINTAIN-Ouroboros_Agent_OS-73D4B4?style=for-the-badge&labelColor=111111" alt="Ouroboros Agent OS">
+  <img src="https://img.shields.io/badge/VERIFY-real--world_systems-F2C14E?style=for-the-badge&labelColor=111111" alt="Verifiable real-world systems">
 </p>
 
 <p>
@@ -17,15 +23,22 @@
   <img src="https://img.shields.io/badge/MS_CS-CU_Boulder-29B5E8?style=flat-square&labelColor=12233F" alt="CU Boulder MS CS">
 </p>
 
-<a href="#open-source--ecosystem">Ecosystem</a> · <a href="#selected-systems">Selected systems</a> · <a href="#research--speaking">Research &amp; speaking</a> · <a href="#recognition">Recognition</a> · <a href="https://ouroboros.is/">ouroboros.is</a> · <a href="https://www.linkedin.com/in/sergiobuilds">LinkedIn</a>
+<a href="#the-thesis">Thesis</a> · <a href="#open-source--ecosystem">Ecosystem</a> · <a href="#selected-systems">Selected systems</a> · <a href="#research--speaking">Research &amp; speaking</a> · <a href="#recognition">Recognition</a> · <a href="https://ouroboros.is/">ouroboros.is</a> · <a href="https://www.linkedin.com/in/sergiobuilds">LinkedIn</a>
 
 </div>
 
 ---
 
-From operations at **P&G** and **McDonald's** to M&A due diligence, internal controls, and CPA practice, my work has centered on one question: **how to build systems where quality holds regardless of who runs them.** Today I turn regulations and expert judgment into software-verifiable agent workflows, and help grow an open ecosystem around specification-first AI engineering.
+## The Thesis
 
-> 🟦 **CURRENT SIGNAL** &nbsp; Maintaining **[Ouroboros](https://github.com/Q00/ouroboros)** (6.4k+ stars, 36 merged PRs), co-leading **OOO Seed KR** (100-builder cohort), and building verifiable agent systems across physical devices, payments, and compliance.
+> **The bottleneck in AI is no longer intelligence — it is delegation.**  
+> Clear boundaries of authority, explicit approval rules, and verifiable execution are what turn a demo into a system people trust with real work, real devices, and real money.
+
+My path has always been about building systems where quality holds regardless of who runs them — from operations at **McDonald's** and **P&G**, to cross-border M&A due diligence, internal controls, government grant audits (zero findings), and **Washington State CPA** practice. Today I translate regulations, domain expertise, and operational judgment into **specification-first, software-verifiable agent systems** — and grow the open ecosystem around them.
+
+> 🟦 **CURRENT SIGNAL** &nbsp; Maintaining **[Ouroboros](https://github.com/Q00/ouroboros)** (6.4k+ stars · 44 PRs authored / 36 merged), co-leading **OOO Seed KR** (100-builder cohort), and building bounded-autonomy systems across physical devices, payments, and compliance.
+
+---
 
 ## Open-Source & Ecosystem
 
@@ -43,7 +56,7 @@ From operations at **P&G** and **McDonald's** to M&A due diligence, internal con
 <td width="50%" valign="top">
 <img src="https://img.shields.io/badge/CO--ORGANIZER-OURO_LABS-F2C14E?style=flat-square&labelColor=111111" alt="OURO LABS Co-organizer"><br><br>
 <a href="https://github.com/Ouro-labs"><b>OURO LABS</b></a><br><sub>Open infrastructure, education, and builder community</sub>
-<p>Growing a global community of builders who ship specification-driven, verifiable agent systems.</p>
+<p>Building the standard and training the builders who ship specification-driven, verifiable agent systems.</p>
 <ul>
 <li><a href="https://github.com/Ouro-labs/ourocode"><b>ourocode</b></a> · native CLI and MCP orchestration</li>
 <li><b>OOO Seed KR</b> · 3-month practical AI builder program (100 builders)</li>
@@ -64,7 +77,7 @@ From operations at **P&G** and **McDonald's** to M&A due diligence, internal con
 <td width="50%" valign="top">
 <img src="https://img.shields.io/badge/PHYSICAL_AI-OBA.RUN_2ND-E83E78?style=flat-square&labelColor=111111" alt="Physical AI"><br><br>
 <a href="https://github.com/sergiobuilds/kevin"><b>KEVIN</b></a><br><sub>Terminal AI for legacy physical devices</sub>
-<p>Controls real-world appliances and legacy devices with no APIs through natural language and verifiable execution.</p>
+<p>Controls real-world appliances and legacy devices with no APIs through natural language and verifiable execution proofs.</p>
 </td>
 <td width="50%" valign="top">
 <img src="https://img.shields.io/badge/AGENT_PAYMENTS-SOLANA-9945FF?style=flat-square&labelColor=111111" alt="Agent payments on Solana"><br><br>
@@ -115,11 +128,11 @@ From operations at **P&G** and **McDonald's** to M&A due diligence, internal con
 </ul>
 </td>
 <td width="50%" valign="top">
-<img src="https://img.shields.io/badge/SPEAKING_&_EDU-COMMUNITY-F2C14E?style=flat-square&labelColor=111111" alt="Speaking and Education"><br><br>
+<img src="https://img.shields.io/badge/SPEAKING_&_CREDENTIALS-GLOBAL-F2C14E?style=flat-square&labelColor=111111" alt="Speaking and Credentials"><br><br>
 <ul>
 <li><b>Speaker</b> — <i>Inflection Point (변곡점)</i> AI Community Event (Nov 2026)</li>
 <li><b>Co-designer &amp; Instructor</b> — <i>OOO Seed KR</i> (3-month cohort, 100 builders)</li>
-<li><b>Background</b> — Washington State CPA · CU Boulder MS CS (2026–) · UTokyo Matsuo-Iwasawa Lab AI · Korea University</li>
+<li><b>Credentials</b> — Washington State CPA · CU Boulder MS CS (2026–) · UTokyo Matsuo-Iwasawa Lab AI · Korea University (Economics &amp; English)</li>
 </ul>
 </td>
 </tr>
@@ -139,7 +152,7 @@ From operations at **P&G** and **McDonald's** to M&A due diligence, internal con
 
 <div align="center">
 
-### Build systems that hold up. Open them. Let them learn.
+### Delegate safely. Verify everything. Build systems that last.
 
 <a href="https://ouroboros.is/">Ouroboros</a> · <a href="https://github.com/Ouro-labs">OURO LABS</a> · <a href="https://www.linkedin.com/in/sergiobuilds">LinkedIn</a> · <a href="https://github.com/sergiobuilds?tab=repositories">All repositories</a>
 
